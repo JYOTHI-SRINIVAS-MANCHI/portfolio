@@ -3,7 +3,7 @@ const projects = [
     id: 1,
     featured: true,
     title: "Coffee Sales Business Analysis",
-    image: "/projects/coffee-dashboard.png",
+    image: "/images/coffee-dashboard.png",
 
     problem:
       "The company lacked visibility into sales performance, regional trends, and product profitability.",
@@ -33,7 +33,7 @@ const projects = [
     id: 2,
     featured: false ,
     title: "HR Workforce Dashboard",
-    image: "/projects/hr-dashboard.png",
+    image: "/images/hr-dashboard.png",
 
     problem:
       "HR lacked a centralized view of employee demographics, attrition, and department performance.",
@@ -63,7 +63,7 @@ const projects = [
     id: 3,
     featured: true,
     title: "Amazon Sales Dashboard",
-    image: "/projects/amazon-dashboard.png",
+    image: "/images/amazon-dashboard.png",
 
     problem:
       "Analyzed Amazon sales data to uncover sales trends and customer purchasing behavior.",
@@ -94,7 +94,7 @@ const projects = [
     id: 4,
     featured: false,
     title: "Blinkit Dashboard",
-    image: "/projects/blinkit-dashboard.png",
+    image: "/images/blinkit-dashboard.png",
 
     problem:
       "Evaluated grocery sales performance and customer purchasing patterns.",
@@ -125,7 +125,7 @@ const projects = [
     id: 5,
     featured: true,
     title: "PhonePe Transaction Insights",
-    image: "/projects/phonepe-dashboard.png",
+    image: "/images/phonepe-dashboard.png",
 
     problem:
       "Explored digital payment transactions across different states and years.",
