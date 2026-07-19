@@ -33,7 +33,7 @@ function Hero() {
             </p>
 
             <h1 className="text-5xl lg:text-7xl font-black leading-tight">
-                  <span className="text-white">Jyothi Srinivas </span>
+                  <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Jyothi Srinivas </span>
                     <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
                   Manchi
                   </span>
