@@ -113,7 +113,7 @@ function Hero() {
   </a>
 
   <a
-    href="/resume/resume.pdf"
+    href="resume/resume.pdf"
     target="_blank"
     rel="noopener noreferrer"
     className="border border-slate-600 text-white hover:text-cyan-400 hover:border-cyan-400 px-7 py-4 rounded-xl transition duration-300"
